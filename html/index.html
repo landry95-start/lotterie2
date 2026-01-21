@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../css/style.css" rel="stylesheet">
+    <script src="../javascript/lotterie.js" defer></script>
+    <script src="../javascript/jquery-3.7.1.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="head">
+        <div class="head1">
+            <h2 class="title0">Machine</h2>
+            <h2 class="title1">Generateur de numero de loto entre 0 et 49</h2>
+            <div class="generetor">
+                <div class="number">
+                    -
+                </div>
+                <div class="number">
+                    -
+                </div>
+                <div class="number">
+                    -
+                </div>
+                <div class="number">
+                    -
+                </div>
+                <div class="number">
+                    -
+                </div>
+            </div>
+            <h2 class="title2">Numero chance entre 0  et 10</h2>
+            <div id="number2">
+                    -
+            </div>
+            <div class="btn">
+                <button id="button">generer</button>
+                <button id="button1">Effacer</button>
+                <button id="button3">valider</button>
+            </div>
+        </div>
+        <div class="head2">
+            <h2 class="title0">joueur</h2>
+            <h2 class="title1">Generateur de numero de loto entre 0 et 49</h2>
+            <div id="lite">
+                <input type="text" class="generate">
+                <input type="text" class="generate">
+                <input type="text" class="generate">
+                <input type="text" class="generate">
+                <input type="text" class="generate">
+            </div>
+            <h2 class="title2">Numero chance entre 0  et 10</h2>
+            <input type="text" id="generate1">
+            <button id="button2">Effacer</button>
+        </div>
+    </div>
+    <header>
+        <div id="news">
+            <h2>Principe du jeu</h2>
+            <h4>-regle 1:</h4>
+            <p>le joueur entre les differents numero dans l'espace reserve</p>
+            <h4>-regle 2:</h4>
+            <p>pour valider le joueur doit avoir trouver au moins 3 bons numeros</p>
+            <h4>-regle 3:</h4>
+            <p>le joueur qui trouve en plus des bons numeros le numero chance dernier recoit plus gains</p>
+            <span id="exemple">
+                Exemple : si un joueur qui trouve les numeros principaux sans le numero chance gagne <span>5000 Fcfa</span> 
+                celui qui gagne avec le numero chance recoit <span>8000 Fcfa</span>
+            </span>
+            <h4>-regle 4:</h4>
+            <p>si le joueur trouve deux numeros mais trouve le numero chance ce dernier valide la partie et recoit un gains</p>
+        </div>
+    </header>
+
+</body>
+</html>

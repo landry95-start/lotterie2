@@ -1,0 +1,167 @@
+*{
+    box-sizing: border-box;
+}
+
+.title0{
+    text-align: center;
+    color: red;
+    width: 500px;
+}
+
+.title1{
+    margin-left: 30px;
+}
+
+.head{
+    display: grid;
+    grid: 120px 120px 120px/240px 240px 240px;
+    grid-gap: 50px 500px;
+}
+
+.head1{
+    width: 500px;
+    height: 500px;
+}
+
+.generetor{
+    display: flex;
+}
+
+.number{
+    position: relative;
+    height: 65px;
+    width: 65px;
+    border-radius: 50%;
+    background-color: rgb(226, 71, 71);
+    margin-left: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+.title2{
+    text-align: center;
+}
+
+.btn{
+    margin-top: 10%;
+    margin-left: 30px;
+}
+
+#button{
+    height: 40px;
+    width: 210px;
+    background-color: rgb(226, 71, 71);
+    color: white;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#button1{
+    height: 40px;
+    width: 210px;
+    background-color: rgb(226, 71, 71);
+    color: white;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+#number2{
+    position: relative;
+    height: 65px;
+    width: 65px;
+    border-radius: 50%;
+    background-color: rgb(226, 71, 71);
+    margin-left: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+.head2{
+    width: 500px;
+    height: 500px;
+}
+
+input{
+    text-align: center;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border: none;
+    background-color: rgb(226, 71, 71);
+    color: white;
+    font-weight: bold;
+    margin-left: 30px;
+}
+
+#generate1{
+    margin-left: 45%;
+}
+
+#button2{
+    height: 40px;
+    width: 210px;
+    background-color: rgb(226, 71, 71);
+    color: white;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10%;
+    margin-left: 30%;
+}
+
+/*bouton de validation*/
+
+#button3{
+    height: 40px;
+    width: 210px;
+    background-color: rgb(226, 71, 71);
+    color: white;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10%;
+    margin-left: 25%;
+}
+
+/*block d'informations*/
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60vh;
+}
+
+
+#news{
+    box-shadow: 0px 1px 2px red;
+    height: 600px;
+    width: 320px;
+
+}
+
+#news h2{
+    text-align: center;
+    color: gray;
+}
+
+#news h4{
+    color: red;
+}
+
+#news p{
+    color: gray;
+}
